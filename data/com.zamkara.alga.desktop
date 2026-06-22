@@ -1,0 +1,12 @@
+# Signature: emFta2FyYQ==
+[Desktop Entry]
+Name=Ark Wizard
+GenericName=System Installer
+Comment=Install Ark Linux to your system
+Exec=alga
+Icon=drive-harddisk-solidstate
+Terminal=false
+Type=Application
+DBusActivatable=true
+Categories=System;
+StartupNotify=true
